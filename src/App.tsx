@@ -257,7 +257,7 @@ function App() {
             transition={{ duration: 0.7 }}
             className="text-2xl md:text-3xl font-semibold gradient-text mb-6"
           >
-            Backend Developer | Python • Django • FastAPI
+            Full Stack Developer | Python • Django • FastAPI
           </motion.h2>
 
           {/* Contact Info */}
@@ -295,10 +295,10 @@ function App() {
             transition={{ delay: 0.5 }}
             className="text-lg text-gray-700 mb-10 leading-relaxed max-w-3xl mx-auto"
           >
-            Backend Developer specializing in building scalable web applications
-            using Python, Django, and FastAPI. Experienced in developing REST
-            APIs, optimizing databases, and integrating machine learning models
-            into real-world applications.
+            Backend Developer & Full Stack Developer specializing in building
+            scalable web applications using Python, Django, and FastAPI.
+            Experienced in developing REST APIs, optimizing databases, and
+            integrating machine learning models into real-world applications.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -373,7 +373,7 @@ function App() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/chetan-rathod-5b229325a/"
+              href="https://www.linkedin.com/in/chetan-rathod-1ba801409/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-white shadow-md hover:shadow-lg hover:scale-110 transition"
@@ -1151,11 +1151,11 @@ function App() {
                 {/* Email */}
                 <motion.a
                   whileHover={{ x: 5 }}
-                  href="mailto:chetanrathodins03@gmail.com"
+                  href="mailto:chetan.rathodd03@gmail.com"
                   className="flex items-center gap-3 text-gray-300 hover:text-blue-400 transition"
                 >
                   <Mail className="w-5 h-5" />
-                  chetanrathodins03@gmail.com
+                  chetan.rathodd03@gmail.com
                 </motion.a>
 
                 {/* Phone */}
